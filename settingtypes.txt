@@ -1,0 +1,2 @@
+ev12_build_speed (Szybkosc budowania) float 0.5 0.1 2.0
+ev12_bot_greeting (Powitanie bota) string Bot EV12 melduje sie!
